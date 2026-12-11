@@ -1,0 +1,43 @@
+
+{
+  "statistics": {
+    "revenue": "$48,500",
+    "users": 1250,
+    "orders": 845,
+    "growth": "18.5%"
+  },
+  "revenue": {
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+    "values": [12000, 18000, 15000, 25000, 32000, 48500]
+  },
+  "orders": [
+    {
+      "id": "#ORD001",
+      "customer": "John Smith",
+      "date": "2026-12-01",
+      "amount": "$250",
+      "status": "Completed"
+    },
+    {
+      "id": "#ORD002",
+      "customer": "Sarah Johnson",
+      "date": "2026-12-02",
+      "amount": "$450",
+      "status": "Pending"
+    },
+    {
+      "id": "#ORD003",
+      "customer": "Michael Brown",
+      "date": "2026-12-03",
+      "amount": "$180",
+      "status": "Completed"
+    },
+    {
+      "id": "#ORD004",
+      "customer": "Emily Davis",
+      "date": "2026-12-04",
+      "amount": "$320",
+      "status": "Cancelled"
+    }
+  ]
+}
