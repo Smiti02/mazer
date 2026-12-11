@@ -1,3 +1,92 @@
+# Customized Admin Analytics Dashboard
+
+A responsive, data-driven Admin Analytics Dashboard developed as part of a Front-End Skill Assessment using the open-source Mazer Bootstrap 5 template.
+
+## Project Overview
+
+The original Mazer dashboard has been customized into an Admin Analytics Dashboard to demonstrate frontend development, UI customization, responsive design, and integration of external JSON data.
+
+## Features
+
+- Customized Admin Analytics Dashboard interface.
+- Four statistics cards displaying:
+  - Total Revenue
+  - Total Users
+  - Total Orders
+  - Growth
+- Monthly Revenue Analytics chart using ApexCharts.
+- JSON-based dashboard data integration.
+- Dynamically populated statistics and dashboard components.
+- Recent Orders table.
+- Responsive layout using Bootstrap 5.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript (ES6)
+- JSON
+- ApexCharts
+- Vite
+
+## Data Integration
+
+Dashboard data is stored in:
+
+`src/assets/static/data/dashboard.json`
+
+JavaScript uses the Fetch API with async/await to retrieve the JSON data and dynamically display dashboard statistics, revenue information, and order details.
+
+ApexCharts is used to visualize monthly revenue.
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Smiti02/mazer.git
+cd mazer
+```
+
+**2. Install dependencies**
+
+```bash
+npm install --legacy-peer-deps --ignore-scripts
+```
+
+**3. Start the development server**
+
+```bash
+npm run dev
+```
+
+**4. Open in your browser**
+
+Visit `http://localhost:5173/`.
+
+## Production Build
+
+Run the following command to generate the production build:
+
+```bash
+npm run build
+```
+
+## Original Template and Attribution
+
+This project is customized using [Mazer](https://github.com/zuramai/mazer), an open-source Bootstrap 5 admin dashboard template created by Saugi.
+
+The original MIT License and template documentation are retained below.
+
+**Repository:** https://github.com/Smiti02/mazer
+
+**Original Repository:** https://github.com/zuramai/mazer
+
+---
+
+
+
 <h1 align="center">Mazer Dashboard</h1>
 
 ![Mazer Screenshot](https://user-images.githubusercontent.com/45036724/167523601-9d20fb17-1989-488f-b619-cb53c0db8898.png)
